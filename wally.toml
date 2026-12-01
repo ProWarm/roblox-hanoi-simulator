@@ -1,0 +1,7 @@
+[dependencies]
+# Пример зависимостей (раскомментируй нужные)
+# rodio = "josephpng/rodio@1.0.0"
+# signal = "merely/signal@1.0.0"
+
+[sources]
+default = "https://wally.run/"
